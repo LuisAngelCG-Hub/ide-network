@@ -16,7 +16,14 @@
 </p>
 
 <p align="center">
-  <img src="assets/ide-interface-real.webp" alt="IDE.Network real Windows 11 interface with Explorer, Live Code/Diffs Editor, Views menu, PowerShell ConPTY terminal, and Autonomous Agent pane" width="960" />
+  <a href="https://ide.network/" title="Watch full 1080p interactive demo on ide.network">
+    <img src="assets/ide-network-demo.gif" alt="IDE.Network live Windows 11 demo showing right-click launch, syntax-highlighted Editor, Diffs, Ollama + Cloud BYOK multi-model picker, /security Skill, and readable .md artifact viewer" width="840" />
+  </a>
+  <br />
+  <sub>
+    <strong>Live Demo Highlight</strong> · Windows Shell Launch · Editor &amp; Diffs · Multi-Model BYOK (Cloud + Ollama) · <code>/security</code> Skill · Readable <code>.md</code> Viewer —
+    <a href="https://ide.network/">Watch full 1080p video on ide.network ↗</a>
+  </sub>
 </p>
 
 ---
