@@ -2,10 +2,10 @@
   <img src="assets/logo.png" alt="IDE.Network Logo" width="72" height="72" />
 </p>
 
-<h1 align="center">IDE.Network — Native Windows Agentic IDE for Aider CLI + BYOK</h1>
+<h1 align="center">IDE.Network — Native Windows Agentic IDE (Rust + BYOK)</h1>
 
 <p align="center">
-  Native <strong>Rust + <code>egui</code></strong> desktop IDE for Windows 10/11 built to pair <strong>Aider CLI</strong> (Git-centric coding) with an <strong>Antigravity-style multi-pane autonomous agent</strong>—strictly <strong>100% BYOK (Bring Your Own Key)</strong> with <strong>0% token markup</strong>.
+  Native <strong>Rust + <code>egui</code></strong> desktop IDE for Windows 10/11 built for developers who want an <strong>Antigravity-style multi-pane autonomous agent</strong> with <strong>100% BYOK</strong> freedom (and an embedded PowerShell ConPTY pane where you can also run <code>aider</code> or any CLI) — with <strong>0% token markup</strong>.
 </p>
 
 <p align="center">
@@ -16,21 +16,21 @@
 </p>
 
 <p align="center">
-  <img src="assets/ide-interface-real.webp" alt="IDE.Network real Windows 11 interface with Explorer, Live Code/Diff Editor, PowerShell + Aider CLI, and Autonomous Agent pane" width="960" />
+  <img src="assets/ide-interface-real.webp" alt="IDE.Network real Windows 11 interface with Explorer, Live Code/Diffs Editor, Views menu, PowerShell ConPTY terminal, and Autonomous Agent pane" width="960" />
 </p>
 
 ---
 
-## Why combine Aider CLI + an Autonomous Agent?
+## Why move from terminal-only Aider to a native Agentic IDE?
 
-Plain **Aider CLI** is fast and Git-disciplined, but terminal-only workflows lack a visual Explorer, live Diff editor, and browser automation. Closed cloud agentic IDEs add those panes, but lock you into proprietary quotas and model filters.
+Plain **Aider CLI** is fast and Git-disciplined, but terminal-only workflows lack a visual Explorer, live Diffs, checkpoints, and browser automation. Closed cloud agentic IDEs add those panes, but lock you into proprietary quotas and model filters.
 
 **IDE.Network** gives you **4 synchronized panes** in one lightweight Windows binary:
 
-1. **File Explorer** — Launches via the native Windows 11 right-click context menu on any folder (with or without Git initialized).
-2. **Live Code & Git Diff Editor** — Immediate visual inspection as Aider CLI or the Agent edits files.
-3. **Synced PowerShell + Aider CLI** — Always rooted at your active folder so `/add`, `/architect`, and `/diff` run without manual path juggling.
-4. **Autonomous Rust Agent** — Official `@playwright/mcp`, native Chromium CDP, Windows UIAutomation, plus external file attachment by pasting full Windows paths.
+1. **File Explorer & Git Repo Changes** — Launches via the native Windows 11 right-click context menu on any folder (with or without Git initialized).
+2. **Live Editor, Diffs & `Views` Menu** — Immediate visual inspection plus compact views for `Skills`, `Logs`, `Checkpoints`, `Repo-Map`, `Memory`, and `MCP Telemetry`.
+3. **Synced PowerShell (ConPTY) Terminal** — Rooted directly at your active project folder so `git`, `cargo`, `npm`, or your local `aider` CLI work immediately without switching windows.
+4. **Native Autonomous Rust Agent** — Official `@playwright/mcp`, native Chromium CDP, Windows UIAutomation, plus external file attachment by pasting full Windows paths.
 
 ---
 
@@ -40,7 +40,7 @@ Plain **Aider CLI** is fast and Git-disciplined, but terminal-only workflows lac
 | --- | --- | --- | --- |
 | **Runtime & UI** | Terminal-only text loop | Heavy Electron shell with cloud lock-in | Native Windows **Rust + `egui`** (4 synced panes) |
 | **Model & API Pricing** | BYOK API or local Ollama | Vendor-gated tiers & token markups | **100% BYOK (0% fee)**: Railway, OpenAI-compatible, Abliterated, Ollama |
-| **Autonomous Tooling** | Git edits + shell runs | Proprietary built-in agent only | Synced **Aider CLI + Rust Agent** with bounded synthesis |
+| **Autonomous Tooling** | Git edits + shell runs | Proprietary built-in agent only | Native **Rust Agent** with bounded synthesis + **PowerShell ConPTY** (run `aider` or any CLI) |
 | **Browser & Desktop RPA** | Manual external scripts | Vendor-controlled headless preview | **`@playwright/mcp`** + native **Chromium CDP** + **UIAutomation** |
 | **Token Efficiency & Security** | Full-file / repo-map prompts | Large hidden system prompts | **-60% initial prompt tokens** + HAR/RPA (64 MB) & MV3 security scanner |
 
